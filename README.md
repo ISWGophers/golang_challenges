@@ -9,10 +9,6 @@ Feel free to contribute! Only open-source challenges please!
 
 | | Company | Stack | Test
 |--|--|--|--
-| :tr: | [Teknasyon](https://teknasyon.com/) | Golang, Kafka, Docker, Git | [Code →](https://github.com/Teknasyon/assessments-backend) 
-| :uk: | [Reach Industries](https://reach.industries/) | Golang, Docker, Kafka | [Code →](https://github.com/Reach-Industries/Backend-Golang-Developer-Test)
-| :us: | [Form3]( https://form3.tech) | Golang, Docker | [Code →](https://github.com/form3tech-oss/interview-accountapi)
-| :us: | [Form3](https://form3.tech/) | Golang | [Code →](https://github.com/form3tech-oss/interview-simulator)
 | 🇨🇱: | [Fastwork](https://fastwork.co) | Golang | [Code →](https://github.com/fastworkco/swe-interview-go)
 | :portugal: | [Unbabel](https://unbabel.com/) | Golang | [Code →](https://github.com/Unbabel/backend-engineering-challenge)
 | :canada: | [RareCircles](https://rarecircles.com/) | Golang | [Code →](https://github.com/rarecircles/backend-challenge-go)
@@ -35,6 +31,10 @@ Feel free to contribute! Only open-source challenges please!
 | :us: | [Kensu](http://www.kensu.io) | Golang | [Code →](https://github.com/kensuio/exercise-dev-backend/blob/main/go/carrier-pricing/carrier-data.md)
 | :us: | [StackPath](https://www.stackpath.com/) | Golang | [Code →](https://github.com/stackpath/backend-developer-tests)
 | :us: | [Checkout](https://www.checkout.com/careers) | Golang | [Code →](https://github.com/cko-recruitment/payment-gateway-challenge-go)
+| :tr: | [Teknasyon](https://teknasyon.com/) | Golang, Kafka, Docker, Git | [Code →](https://github.com/Teknasyon/assessments-backend) 
+| :uk: | [Reach Industries](https://reach.industries/) | Golang, Docker, Kafka | [Code →](https://github.com/Reach-Industries/Backend-Golang-Developer-Test)
+| :us: | [Form3]( https://form3.tech) | Golang, Docker | [Code →](https://github.com/form3tech-oss/interview-accountapi)
+| :us: | [Form3](https://form3.tech/) | Golang | [Code →](https://github.com/form3tech-oss/interview-simulator)
 | :fr: | [AirCall](https://aircall.io/) | Any Programming Language | [Code →](https://github.com/aircall/technical-test-backend-api)
 | :fr: | [AirCall](https://aircall.io/) | Any Programming Language | [Code →](https://github.com/aircall/technical-test-pager)
 | :brazil: | [Bossabox](https://bossabox.com/para-profissionais) | Any Programming Language, Web API | [Code →](https://www.notion.so/Back-end-0b2c45f1a00e4a849eefe3b1d57f23c6)
@@ -86,6 +86,7 @@ Feel free to contribute! Only open-source challenges please!
 | :us: | [Fly.io](https://fly.io/) | Golang | [Code →](https://github.com/fly-hiring/platform-challenge)
 | :us: | [GlobalWebIndex](https://www.gwi.com/) | Golang | [Code →](https://github.com/GlobalWebIndex/platform-go-challenge)
 | :us: | [Form3](https://www.form3.tech/) | Golang, Terraform | [Code →](https://github.com/form3tech-oss/platform-interview)
+| :us: | [Form3](https://www.form3.tech/) | Golang, Kubernetes | [Code →](https://github.com/form3tech-oss/kubernetes-interview/tree/add-interview-guide)
 | :us: | [PipeOps](https://pipeops.io) | Golang | [Code →](https://github.com/PipeOpsHQ/golang-take-home-test)
 | :fr: | [Ten Ten](https://github.com/tentenapp) | Any Programming Language | [Code →](https://github.com/tentenapp/platform-interview-test)
 | :czech_republic: | [Mews](https://mews.com) | Any Programming Language, Logs Analysis | [Code →](https://github.com/MewsSystems/tech-platform-engineering-interview-task)
@@ -94,6 +95,7 @@ Feel free to contribute! Only open-source challenges please!
 | 🇬🇧 | [Code Your Future](https://systems.codeyourfuture.io/) | Golang | [Code →](https://github.com/CodeYourFuture/immersive-go-course)
 | 🇰🇵: | [Talent Plan](https://tidb.net/talent-plan) | Golang | [Code →](https://github.com/talent-plan/tinysql)
 | 🇰🇵: | [Talent Plan](https://tidb.net/talent-plan) | Golang | [Code →](https://github.com/talent-plan/tinykv)
+| :us: | [Aphyr](https://github.com/aphyr) | Golang, Distributed Systems | [Code →](https://github.com/aphyr/distsys-class)
 | :us: | [Fly.io](https://fly.io/) | Golang, Distributed Systems | [Code →](https://github.com/fly-hiring/platform-challenge)
 | :us: | [MIT](https://www.mit.edu/) | Golang, Distributed Systems | [Code →](https://learncs.me/mit/6.824)
 
